@@ -1,0 +1,31 @@
+2
+Ivanov
+Ivan
+Ivanovich
+Male
+Russian
+180
+75
+1990
+05
+15
++375291234567
+Brest
+Lenina str. 10
+1234567890123456
+BY12345678901234567890
+Petrov
+Petr
+Petrovich
+Male
+Belarusian
+175
+70
+1995
+10
+20
++375292345678
+Minsk
+Pushkina str. 20
+9876543210987654
+BY98765432109876543210
